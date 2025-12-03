@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OBank - Menu Principal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-university"></i> OBank</h1>
+            <p class="subtitle">O Banco que Entende Você</p>
+        </header>
+        
+        <main>
+            <div class="menu-container">
+                <!-- Informações do usuário -->
+                <div class="user-info" id="userInfo">
+                    <div>
+                        <h2 id="userName">Olá, Cliente!</h2>
+                        <p>Saldo total das contas:</p>
+                        <div class="balance" id="userBalance">R$ 0,00</div>
+                    </div>
+                    <div>
+                        <button id="logoutBtn" class="btn btn-danger">
+                            <i class="fas fa-sign-out-alt"></i> Sair
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Menu de opções -->
+                <div class="menu-grid">
+                    <a href="contas.html" class="menu-card">
+                        <i class="fas fa-university"></i>
+                        <h3>Contas</h3>
+                        <p>Gerencie suas contas bancárias</p>
+                        <small id="contasCount">0 conta(s)</small>
+                    </a>
+                    
+                    <a href="operacao.html" class="menu-card">
+                        <i class="fas fa-exchange-alt"></i>
+                        <h3>Operações</h3>
+                        <p>Realize saques e depósitos</p>
+                    </a>
+                    
+                    <a href="extrato.html" class="menu-card">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                        <h3>Extrato</h3>
+                        <p>Consulte suas movimentações</p>
+                    </a>
+                </div>
+                
+                <!-- Informações rápidas -->
+                <div class="quick-info">
+                    <h3><i class="fas fa-info-circle"></i> Informações importantes</h3>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <p>Sessão segura - expira em 5 minuto de inatividade</p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <p>Suporte: (31) 1234-5678</p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <p>Horário de atendimento: 24h</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2025 OBank - Centro Federal de Educação Tecnológica de Minas Gerais</p>
+        </footer>
+    </div>
+    
+    <script src="js/utils.js"></script>
+    <script src="js/session.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/menu.js"></script>
+</body>
+</html>

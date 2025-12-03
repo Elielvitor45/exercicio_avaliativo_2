@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OBank - Gerenciar Contas</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-university"></i> OBank</h1>
+            <p class="subtitle">Gerenciamento de Contas</p>
+        </header>
+        
+        <main>
+            <div class="menu-container">
+                <div class="header-actions">
+                    <button id="voltarBtn" class="btn btn-outline" type="button">
+                        <i class="fas fa-arrow-left"></i> Voltar
+                    </button>
+                    <h2><i class="fas fa-university"></i> Minhas Contas</h2>
+                </div>
+                
+                <!-- Resumo de saldo -->
+                <div class="summary-card">
+                    <div class="summary-item">
+                        <i class="fas fa-wallet"></i>
+                        <div>
+                            <h3>Saldo Total</h3>
+                            <div class="amount" id="saldoTotal">R$ 0,00</div>
+                        </div>
+                    </div>
+                    <div class="summary-item">
+                        <div>
+                            <h3>Criar nova conta</h3>
+                            <button id="criarContaBtn" class="btn btn-secondary">
+                                <i class="fas fa-plus"></i> Criar Conta
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Lista de contas -->
+                <div class="table-container">
+                    <h3><i class="fas fa-list"></i> Contas cadastradas</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Número da conta</th>
+                                <th>Saldo</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody id="contasList">
+                            <tr>
+                                <td colspan="3" style="text-align: center; padding: 40px;">
+                                    <i class="fas fa-spinner fa-spin"></i> Carregando contas...
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <!-- Informações sobre contas -->
+                <div class="info-box">
+                    <h4><i class="fas fa-info-circle"></i> Como funciona o número da conta?</h4>
+                    <p>O número da conta é gerado automaticamente no formato <strong>AA-999999</strong>, onde:</p>
+                    <ul>
+                        <li><strong>AA</strong>: Duas primeiras letras do seu nome (em maiúsculas)</li>
+                        <li><strong>999999</strong>: Número aleatório de 6 dígitos</li>
+                    </ul>
+                    <p>Exemplo: Para o cliente "Maria Silva", uma conta poderia ser <strong>MA-123456</strong></p>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2025 OBank - Centro Federal de Educação Tecnológica de Minas Gerais</p>
+        </footer>
+    </div>
+    
+    <script src="js/utils.js"></script>
+    <script src="js/session.js"></script>
+    <script src="js/contas.js"></script>
+</body>
+</html>
